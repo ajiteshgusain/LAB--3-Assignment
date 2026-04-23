@@ -1,12 +1,4 @@
 This file is tailored by Ajitesh Singh Gusain as a B.Tech CSE (Robotics & AI) student at K.R. Mangalam University. It includes:
-* **Academic Context**: Highlights that the project is for your Web Dev II course.
-* **Feature Highlights**: Details the student management, pass/fail logic, and color-coded status requirements from your assignment.
-* **Component Architecture**: Documents the required Header, StudentTable, StudentRow, and AddStudentForm components.
-* **Assignment Rubric**: Includes the marking criteria (Functionality, UI, and Viva) to show you have met all project goals.
-
-To make your README.md even more impressive for your college submission and your LinkedIn portfolio, I have added sections for the Technical Logic you implemented and a Future Scope section that connects this web project to your interest in Robotics.
-
-Here is the enhanced content for your file:
 
 🧠 Implementation Logic
 State Lifting: Student data is managed in the App.jsx component and passed down via props to maintain a "single source of truth" as required.
